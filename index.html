@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Billing System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="logo.png" alt="Ghana Telecom Logo" class="logo" />
+      <h1>Student Billing System</h1>
+      <p>Parent access for IT 300 Level Student - Second Semester</p>
+    </header>
+
+    <section class="card" id="security-section">
+      <h2>Parent Security Verification</h2>
+      <p>Please answer the 3 questions about your ward to view their profile.</p>
+      <form id="security-form">
+        <label>
+          1. What is your ward's date of birth?
+          <input type="text" id="q1" placeholder="e.g. 05/04/2006" required />
+        </label>
+        <label>
+          2. What is your ward's student ID number?
+          <input type="text" id="q2" placeholder="e.g. STU300123" required />
+        </label>
+        <label>
+          3. What is the name of your ward's school?
+          <input type="text" id="q3" placeholder="e.g. Premier Technical College" required />
+        </label>
+        <button type="submit">Verify Parent</button>
+      </form>
+      <p id="error-msg" class="error"></p>
+    </section>
+
+    <section class="card hidden" id="profile-section">
+      <h2>Ward Profile</h2>
+      <div id="profile-details"></div>
+
+      <h3>Upcoming Semester Billing</h3>
+      <div class="table-wrapper">
+        <table id="billing-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Description</th>
+              <th>Amount (GHS)</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="total-amount">0.00</strong>
+      </div>
+      <p><strong>Note:</strong> Payment should be made directly to the school's bank account.</p>
+      <button id="reset-btn" class="secondary">Start Over</button>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
